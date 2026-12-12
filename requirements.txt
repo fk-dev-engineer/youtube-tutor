@@ -1,0 +1,3 @@
+google-genai>=1.11,<3
+faster-whisper>=1.1,<2
+numpy
